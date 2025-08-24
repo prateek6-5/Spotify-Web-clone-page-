@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #121212;
+  color: #fff;
+}
+.main {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 340px;
+  background-color:#121212;
+  padding: 1rem;
+  margin-right:0.5rem;
+  border-radius:1rem;
+  height:100%;
+  overflow-y:auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.content {
+  flex: 1;
+  padding: 20px;
+  border-radius:1rem;
+  background-color:#181818
+  overflow-y: auto;
+}
+.nav-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #b3b3b3;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.nav-option a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
+}
+.library .option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  margin-top:1.5rem;
+}
+
+.lib-option {
+  color: #b3b3b3;
+}
+
+.icon i {
+  margin-left: 10px;
+  cursor: pointer;
+  color: #b3b3b3;
+}
+.boxes {
+  background-color: #242424;
+  padding: 1rem;
+  border-radius: 8px;
+  margin:1rem 0;
+  border-radius:0.75rem;
+
+}
+
+.box-p1 {
+  font-weight: 600;
+  margin-bottom: 5px;
+  border-radius:0.75rem;
+  font-size:1rem;
+  margin-top:6.5rem;
+}
+
+.box-p2 {
+  font-size: 0.65rem;
+  color: #b3b3b3;
+  margin-top:6.5rem;
+  border-radius:0.75rem;
+  opacity:0.9;
+  margin:0.5rem 0;
+}
+
+.badge {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: o.5rem 1rem;
+  border-radius: 100px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dark-badge {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+.sticky-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sticky-nav-icon i {
+  font-size: 20px;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+
+.nav-option i,
+.lib-option i,
+.icon i,
+.sticky-nav-icon i,
+.controls i,
+.extra-controls i {
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-option:hover i,
+.lib-option:hover i,
+.icon i:hover,
+.sticky-nav-icon i:hover,
+.controls i:hover,
+.extra-controls i:hover {
+  color: #1db954; 
+  transform: scale(1.2);
+}
+.nav-option:hover a,
+.lib-option:hover a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.sticky-nav-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cards-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.card {
+  background-color: #181818;
+  padding: 15px;
+  border-radius: 8px;
+  width: 180px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.card-info {
+  font-size: 14px;
+  color: #b3b3b3;
+}
+.music-player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #181818;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.album {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+ .card-small {
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+}
+.song-info {
+  display: flex;
+  flex-direction: column;
+}
+
+  .song-title {
+  font-weight: 600;
+}
+
+ .song-artist {
+  font-size: 12px;
+  color: #b3b3b3;
+}
+ .player-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+ .controls i {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.play-btn {
+  font-size: 28px;
+  color: #1db954;
+}
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+  .progress-bar input {
+  width: 300px;
+}
+.extra-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.extra-controls input {
+  width: 100px;
+}
+.footer .line {
+  height: 1px;
+  background-color: #282828;
+  margin-top: 40px;
+}
